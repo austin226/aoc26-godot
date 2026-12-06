@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="TestInput" format=3 uid="uid://cq56478d3mk0m"]
+
+[ext_resource type="Script" uid="uid://dntl874damj76" path="res://TestInput.cs" id="1_ilini"]
+
+[resource]
+script = ExtResource("1_ilini")
+Input = "57
+57
+55
+57
+76
+78
+57
+45
+43
+78
+43
+76
+43
+78
+57
+45
+57
+76
+43
+43
+76"
+ExpectedOutput = 186276
+metadata/_custom_type_script = "uid://dntl874damj76"

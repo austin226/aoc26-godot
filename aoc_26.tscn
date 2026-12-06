@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://d07okc76jknma" path="res://day.tscn" id="1_iprnh"]
 [ext_resource type="Script" uid="uid://drqth07d2ueic" path="res://Days/Day01.cs" id="2_3n1h1"]
 [ext_resource type="Script" uid="uid://bb42a41bmcvua" path="res://Days/Day02.cs" id="3_bem8l"]
+[ext_resource type="Resource" uid="uid://cq56478d3mk0m" path="res://TestInputs/D01_T1.tres" id="3_ywsyj"]
+[ext_resource type="Resource" uid="uid://ikjk7f1g781e" path="res://TestInputs/D01_T2.tres" id="4_aee0d"]
 
 [node name="AOC26" type="Control" unique_id=1903763253]
 layout_mode = 3
@@ -23,29 +25,8 @@ grow_vertical = 2
 [node name="Day1" parent="Days" unique_id=1594496499 instance=ExtResource("1_iprnh")]
 layout_mode = 2
 script = ExtResource("2_3n1h1")
-TestInput = "57
-57
-55
-57
-76
-78
-57
-45
-43
-78
-43
-76
-43
-78
-57
-45
-57
-76
-43
-43
-76"
-ExpectOutput1 = 186276
-ExpectOutput2 = 193050
+TestInput1 = ExtResource("3_ywsyj")
+TestInput2 = ExtResource("4_aee0d")
 PuzzleInput = "232
 351
 715
@@ -2057,6 +2038,4 @@ PuzzleInput = "232
 [node name="Day2" parent="Days" unique_id=795149058 instance=ExtResource("1_iprnh")]
 layout_mode = 2
 script = ExtResource("3_bem8l")
-TestInput = "obbvb"
-ExpectOutput1 = 16
 PuzzleInput = "ryyrbvbrorovryoboroborobvyvvvyyryvroyrboooyyooovbrroroobororrobobooyobrvobyovorovbrvbborvoobvroorrvroyoovvbbvooorrvobyvobvyrobbobrrbyorovbyvrbrrbooryyryrrrrovoyooorrboboyvyorbbooorvborvyyborbboroyrvrrrovrboorrovbrvbrobbvbrrrroorovvoyrrbvoorovvoboorvrrboooybrbrrrooorryrooorbryrorovyyryoyrvrrobbbbovvvorrooroyorovoyryvbvobrbvyorobvyvvyrovrrvvbvbyovvyorrrbyrybyrrrvrrovrovorryoyyrryoorbobrrvovyvrbobrvbvrobrovrbbyoryyoobvorrvboybbobrroyvorooyyovrbbvbyovovooyvbrobobbbyybbrvvrvyrrobbbooovoyovrovbobyvvyrooobyrbvrobvooybvbborooryrbbrvbybrrbroorvbyyyrbvrbyororyrryrrrroyoorryvvyoorbovrvrvbyryvboboroorovvbyryoboroobbbybbovyvorbrvorooovyrbbvoyobvrvvboorroooyyrrbrobyvvbobryorybrbbrrborvybrbroovrbvvrvbvrvrrobovvovoyrrrbyryvooyrobvrboroororovorvrrrorvyoorovvbvrborbrbobrovobvybrovvbboyoooyroorrvroyryvbvoorvbbrbbbbyyryyrovyybororbbrrovvrrvvrrvryoyorororoobvbrboobvvyrbyvbrvrorbvoyyoorovbvybbyoyrrrbvvyvvvboorrrvoyryrvrrrybbvyoybrbbvrvyoobybovroboovororyrbrrboyyvyobrvvvorbobbvybryobrybvooobvroobrrorvyryvobooovbrobrrrvrbyrbbrrvorvvryoyrrrorbvbrbbbovroyvoorooorbvybbobvyyryrvovobrbboy"
