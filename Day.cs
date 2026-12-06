@@ -6,12 +6,20 @@ public abstract partial class Day : HBoxContainer
 {
     [Export] public TestInput[] TestInput1 { get; set; }
     [Export] public TestInput[] TestInput2 { get; set; }
-    [Export(PropertyHint.MultilineText)] public string PuzzleInput { get; set; }
+    [Export] public PuzzleInput PuzzleInput { get; set; }
 
     protected abstract int DayNumber { get; }
 
     public override void _Ready()
     {
+        TryPart1();
+        TryPart2();
+    }
+
+    private void TryPart1()
+    {
+        if (TestInput1 == null) return;
+
         foreach (var input in TestInput1)
         {
             var testOutput1 = Part1(input.Input);
@@ -24,8 +32,13 @@ public abstract partial class Day : HBoxContainer
 
         GetNode<Control>("%Part1OK").Show();
 
-        var realOutput1 = Part1(PuzzleInput);
+        var realOutput1 = Part1(PuzzleInput.Input);
         GetNode<Label>("%Part1Output").Text = $"{realOutput1}";
+    }
+
+    private void TryPart2()
+    {
+        if (TestInput2 == null) return;
 
         foreach (var input in TestInput2)
         {
@@ -39,7 +52,7 @@ public abstract partial class Day : HBoxContainer
 
         GetNode<Control>("%Part2OK").Show();
 
-        var realOutput2 = Part2(PuzzleInput);
+        var realOutput2 = Part2(PuzzleInput.Input);
         GetNode<Label>("%Part2Output").Text = $"{realOutput2}";
     }
 
