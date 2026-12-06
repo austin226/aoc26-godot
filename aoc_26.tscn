@@ -25,8 +25,8 @@ grow_vertical = 2
 [node name="Day1" parent="Days" unique_id=1594496499 instance=ExtResource("1_iprnh")]
 layout_mode = 2
 script = ExtResource("2_3n1h1")
-TestInput1 = ExtResource("3_ywsyj")
-TestInput2 = ExtResource("4_aee0d")
+TestInput1 = Array[Object]([ExtResource("3_ywsyj")])
+TestInput2 = Array[Object]([ExtResource("4_aee0d")])
 PuzzleInput = "232
 351
 715
