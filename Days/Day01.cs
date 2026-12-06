@@ -1,10 +1,8 @@
-using System;
-using System.Collections.Immutable;
 using System.Linq;
 using Godot.Collections;
 using CollectionExtensions = System.Collections.Generic.CollectionExtensions;
 
-namespace aoc26godot;
+namespace aoc26godot.Days;
 
 public partial class Day01 : Day
 {
