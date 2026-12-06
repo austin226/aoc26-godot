@@ -44,6 +44,7 @@ TestInput = "57
 43
 76"
 ExpectOutput1 = 186276
+ExpectOutput2 = 193050
 PuzzleInput = "232
 351
 715

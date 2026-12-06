@@ -17,18 +17,23 @@ layout_mode = 2
 texture = ExtResource("1_e53rc")
 expand_mode = 2
 
-[node name="Part2OK" type="TextureRect" parent="." unique_id=374514734]
-unique_name_in_owner = true
-visible = false
-layout_mode = 2
-texture = ExtResource("1_e53rc")
-expand_mode = 2
-
 [node name="Part1Error" type="TextureRect" parent="." unique_id=352326504]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 texture = ExtResource("2_xglx6")
+expand_mode = 2
+
+[node name="Part1Output" type="Label" parent="." unique_id=1862285967]
+unique_name_in_owner = true
+layout_mode = 2
+text = "<Part1>"
+
+[node name="Part2OK" type="TextureRect" parent="." unique_id=374514734]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+texture = ExtResource("1_e53rc")
 expand_mode = 2
 
 [node name="Part2Error" type="TextureRect" parent="." unique_id=461885255]
@@ -38,7 +43,7 @@ layout_mode = 2
 texture = ExtResource("2_xglx6")
 expand_mode = 2
 
-[node name="RealOutput" type="Label" parent="." unique_id=1862285967]
+[node name="Part2Output" type="Label" parent="." unique_id=977973769]
 unique_name_in_owner = true
 layout_mode = 2
-text = "<real>"
+text = "<Part2>"
