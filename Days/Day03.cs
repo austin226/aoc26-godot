@@ -1,7 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
+using System.IO.Pipes;
 using System.Linq;
+using System.Text;
 using Godot;
 
 namespace aoc26godot.Days;
@@ -31,7 +33,7 @@ public partial class Day03 : Day
 
         return treePositions;
     }
-    
+
     private static int CountSquares(List<List<int>> treePositions)
     {
         var squaresCount = 0;
@@ -54,13 +56,48 @@ public partial class Day03 : Day
                 if (r + width < treePositions.Count
                     && treePositions[r + width].Contains(a)
                     && treePositions[r + width].Contains(b))
-                {
                     squaresCount++;
-                }
             }
         }
 
         return squaresCount;
+    }
+
+    private static string RotateSquareInput(string input, uint amount)
+    {
+        var lines = input.Split("\n");
+        var width = lines[0].Length;
+        Debug.Assert(width == lines.Length, $"non-square input\n${input}");
+        Debug.Assert(amount < width, "amount >= width");
+
+        List<List<char>> inChars = [];
+        List<List<char>> outChars = [];
+        for (var r = 0; r < width; r++)
+        {
+            List<char> inRow = [];
+            List<char> outRow = [];
+            for (var c = 0; c < width; c++)
+            {
+                inRow.Add(lines[r][c]);
+                outRow.Add('?');
+            }
+            inChars.Add(inRow);
+            outChars.Add(outRow);
+        }
+        
+        // TODO finish rotate, use something like https://www.geeksforgeeks.org/dsa/rotate-matrix-elements/
+
+        var sb = new StringBuilder();
+        foreach (var row in outChars)
+        {
+            foreach (var ch in row)
+            {
+                sb.Append(ch);
+            }
+
+            sb.Append('\n');
+        }
+        return sb.ToString();
     }
 
     protected override int Part1(string input)
@@ -71,6 +108,16 @@ public partial class Day03 : Day
 
     protected override int Part2(string input)
     {
-        return -1;
+        var squareLen = input.IndexOf($"\n", StringComparison.Ordinal);
+        
+        var sum = 0;
+        for (uint i = 0; i < squareLen; i++)
+        {
+            var rotatedInput = RotateSquareInput(input, i);
+            GD.Print(rotatedInput);
+            sum += CountSquares(ParseTreePositions(rotatedInput));
+        }
+
+        return sum;
     }
 }
