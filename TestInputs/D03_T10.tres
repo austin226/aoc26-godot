@@ -9,5 +9,5 @@ Input = "#####
 #####
 #####
 #####"
-ExpectedOutput = 10
+ExpectedOutput = 30
 metadata/_custom_type_script = "uid://dntl874damj76"

@@ -26,7 +26,7 @@ public abstract partial class Day : HBoxContainer
             if (testOutput1 == input.ExpectedOutput) continue;
 
             GetNode<Control>("%Part1Error").Show();
-            GD.PushError($"Day {DayNumber} Part 1: Expect '{input.ExpectedOutput}', actual '{testOutput1}'");
+            GD.PrintErr($"Day {DayNumber} Part 1: Expect '{input.ExpectedOutput}', actual '{testOutput1}'");
             return;
         }
 
@@ -46,7 +46,7 @@ public abstract partial class Day : HBoxContainer
             if (testOutput2 == input.ExpectedOutput) continue;
 
             GetNode<Control>("%Part2Error").Show();
-            GD.PushError($"Day {DayNumber} Part 2: Expect '{input.ExpectedOutput}', actual '{testOutput2}'");
+            GD.PrintErr($"Day {DayNumber} Part 2: Expect '{input.ExpectedOutput}', actual '{testOutput2}'");
             return;
         }
 

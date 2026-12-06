@@ -16,6 +16,17 @@
 [ext_resource type="Resource" uid="uid://c3c068165wghn" path="res://TestInputs/D02_T7.tres" id="13_ekmgx"]
 [ext_resource type="Resource" uid="uid://cej2qdbs8arxt" path="res://TestInputs/D02_T8.tres" id="14_oc0qu"]
 [ext_resource type="Script" uid="uid://d3lnd6i1xdvc1" path="res://Days/Day03.cs" id="16_srh03"]
+[ext_resource type="Resource" uid="uid://b7j10csa3o1yi" path="res://TestInputs/D03_T1.tres" id="17_grpv2"]
+[ext_resource type="Resource" uid="uid://ykyvsequ4hqc" path="res://TestInputs/D03_T2.tres" id="18_6cm2x"]
+[ext_resource type="Resource" uid="uid://b52edo48y0qdb" path="res://TestInputs/D03_T3.tres" id="19_5bs46"]
+[ext_resource type="Resource" uid="uid://bcmgcxqbfamdw" path="res://TestInputs/D03_T4.tres" id="20_8ynif"]
+[ext_resource type="Resource" uid="uid://chciicowfbmx" path="res://TestInputs/D03_T5.tres" id="21_wf2h7"]
+[ext_resource type="Resource" uid="uid://8q6sjl22djgu" path="res://TestInputs/D03_T6.tres" id="22_baiwq"]
+[ext_resource type="Resource" uid="uid://cnkq8gbsmx6c" path="res://TestInputs/D03_T7.tres" id="23_3pxg8"]
+[ext_resource type="Resource" uid="uid://cmcegs8wrmbge" path="res://TestInputs/D03_T8.tres" id="24_kk6la"]
+[ext_resource type="Resource" uid="uid://cur0mo63rfn84" path="res://TestInputs/D03_T9.tres" id="25_0dyql"]
+[ext_resource type="Resource" uid="uid://dahiaj5x00yas" path="res://TestInputs/D03_T10.tres" id="26_m1y41"]
+[ext_resource type="Resource" uid="uid://c0qi2a8r3xd2f" path="res://PuzzleInputs/D03.tres" id="27_u1c77"]
 
 [node name="AOC26" type="Control" unique_id=1903763253]
 layout_mode = 3
@@ -50,4 +61,5 @@ PuzzleInput = ExtResource("11_o0gg4")
 [node name="Day3" parent="Days" unique_id=968833167 instance=ExtResource("1_iprnh")]
 layout_mode = 2
 script = ExtResource("16_srh03")
-PuzzleInput = ExtResource("11_o0gg4")
+TestInput1 = Array[Object]([ExtResource("17_grpv2"), ExtResource("18_6cm2x"), ExtResource("19_5bs46"), ExtResource("20_8ynif"), ExtResource("21_wf2h7"), ExtResource("22_baiwq"), ExtResource("23_3pxg8"), ExtResource("24_kk6la"), ExtResource("25_0dyql"), ExtResource("26_m1y41")])
+PuzzleInput = ExtResource("27_u1c77")
