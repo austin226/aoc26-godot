@@ -10,7 +10,7 @@ public partial class Day02 : Day
     private const string Colors = "roygbv";
     protected override int DayNumber => 2;
 
-    private int Cost(char start, char end)
+    private static int Cost(char start, char end)
     {
         var startPos = Colors.Find(start);
         var endPos = Colors.Find(end);
