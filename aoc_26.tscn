@@ -11,6 +11,10 @@
 [ext_resource type="Resource" uid="uid://dqabfuxb4mjwb" path="res://TestInputs/D02_T3.tres" id="9_f4gxp"]
 [ext_resource type="Resource" uid="uid://dqvydf2rwiret" path="res://TestInputs/D02_T4.tres" id="10_cnk1o"]
 [ext_resource type="Resource" uid="uid://b0bpa28520spt" path="res://PuzzleInputs/D02.tres" id="11_o0gg4"]
+[ext_resource type="Resource" uid="uid://3kxs480qteui" path="res://TestInputs/D02_T5.tres" id="11_ygdvr"]
+[ext_resource type="Resource" uid="uid://bh0qa1x6vwbrw" path="res://TestInputs/D02_T6.tres" id="12_srh03"]
+[ext_resource type="Resource" uid="uid://c3c068165wghn" path="res://TestInputs/D02_T7.tres" id="13_ekmgx"]
+[ext_resource type="Resource" uid="uid://cej2qdbs8arxt" path="res://TestInputs/D02_T8.tres" id="14_oc0qu"]
 
 [node name="AOC26" type="Control" unique_id=1903763253]
 layout_mode = 3
@@ -39,4 +43,5 @@ PuzzleInput = ExtResource("5_mg46d")
 layout_mode = 2
 script = ExtResource("3_bem8l")
 TestInput1 = Array[Object]([ExtResource("7_wuubd"), ExtResource("8_o0gg4"), ExtResource("9_f4gxp"), ExtResource("10_cnk1o")])
+TestInput2 = Array[Object]([ExtResource("12_srh03"), ExtResource("11_ygdvr"), ExtResource("13_ekmgx"), ExtResource("14_oc0qu")])
 PuzzleInput = ExtResource("11_o0gg4")

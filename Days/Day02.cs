@@ -1,31 +1,39 @@
+using System.Collections.Generic;
 using System.Linq;
 using Godot;
-using Godot.Collections;
 
 namespace aoc26godot.Days;
 
 public partial class Day02 : Day
 {
+    private const int NColors = 6;
+    private const string Colors = "roygbv";
     protected override int DayNumber => 2;
 
-    private const string Colors = "roygbvroygbv";
+    private int Cost(char start, char end)
+    {
+        var startPos = Colors.Find(start);
+        var endPos = Colors.Find(end);
+        if (startPos == -1 || endPos == -1)
+        {
+            GD.PushError($"Invalid color char '{startPos}' or '{endPos}");
+            return -1;
+        }
+
+        if (endPos > startPos) return endPos - startPos;
+
+        return NColors + endPos - startPos;
+    }
 
     protected override int Part1(string input)
     {
         var pos = 0;
         var dist = 0;
-        foreach (var c in input)
+        foreach (var end in input)
         {
-            var targetPos = Colors.Find(c, pos + 1);
-            if (targetPos < 0)
-            {
-                GD.PushError($"Invalid color char '{c}'");
-                return -1;
-            }
-
-            dist += targetPos - pos;
-
-            pos = targetPos % 6;
+            var cost = Cost(Colors[pos], end);
+            dist += cost;
+            pos = Colors.Find(end);
         }
 
         return dist;
@@ -33,20 +41,23 @@ public partial class Day02 : Day
 
     protected override int Part2(string input)
     {
-        var pos = 0;
+        var freq = new Godot.Collections.Dictionary<char, int>();
+        foreach (var c in input.ToCharArray())
+            if (!freq.TryAdd(c, 1))
+                freq[c]++;
+
         var dist = 0;
-        foreach (var c in input)
+        var start = 'r';
+        for (var i = 0; i < input.Length; i++)
         {
-            var targetPos = Colors.Find(c, pos + 1);
-            if (targetPos < 0)
-            {
-                GD.PushError($"Invalid color char '{c}'");
-                return -1;
-            }
-
-            dist += targetPos - pos;
-
-            pos = targetPos % 6;
+            var end =
+                freq.Where(e => e.Value > 0)
+                    .MaxBy(e => Cost(start, e.Key))
+                    .Key;
+            freq[end]--;
+            var cost = Cost(start, end);
+            dist += cost;
+            start = end;
         }
 
         return dist;
