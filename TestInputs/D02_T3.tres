@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="TestInput" format=3 uid="uid://dqabfuxb4mjwb"]
+
+[ext_resource type="Script" uid="uid://dntl874damj76" path="res://TestInput.cs" id="1_87ffw"]
+
+[resource]
+script = ExtResource("1_87ffw")
+Input = "vbgyor"
+ExpectedOutput = 30
+metadata/_custom_type_script = "uid://dntl874damj76"
