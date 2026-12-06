@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://d07okc76jknma"]
+
+[ext_resource type="Texture2D" uid="uid://g1mv2nor6vk5" path="res://images/ok_circle.webp" id="1_e53rc"]
+[ext_resource type="Texture2D" uid="uid://dw0mu7qoarvhm" path="res://images/error_circle.webp" id="2_xglx6"]
+
+[node name="Day" type="HBoxContainer" unique_id=1594496499]
+
+[node name="DayLabel" type="Label" parent="." unique_id=1164168380]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Day X"
+
+[node name="Part1OK" type="TextureRect" parent="." unique_id=1023514860]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+texture = ExtResource("1_e53rc")
+expand_mode = 2
+
+[node name="Part2OK" type="TextureRect" parent="." unique_id=374514734]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+texture = ExtResource("1_e53rc")
+expand_mode = 2
+
+[node name="Part1Error" type="TextureRect" parent="." unique_id=352326504]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+texture = ExtResource("2_xglx6")
+expand_mode = 2
+
+[node name="Part2Error" type="TextureRect" parent="." unique_id=461885255]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+texture = ExtResource("2_xglx6")
+expand_mode = 2
+
+[node name="RealOutput" type="Label" parent="." unique_id=1862285967]
+unique_name_in_owner = true
+layout_mode = 2
+text = "<real>"
