@@ -10,7 +10,7 @@ public partial class Day03 : Day
 {
     protected override int DayNumber => 3;
 
-    protected override int Part1(string input)
+    private static List<List<int>> ParseTreePositions(string input)
     {
         var rows = input.Split("\n");
         var h = rows.Length;
@@ -29,6 +29,11 @@ public partial class Day03 : Day
             treePositions.Add(rowTreePos);
         }
 
+        return treePositions;
+    }
+    
+    private static int CountSquares(List<List<int>> treePositions)
+    {
         var squaresCount = 0;
         for (var r = 0; r < treePositions.Count - 1; r++)
         {
@@ -56,6 +61,12 @@ public partial class Day03 : Day
         }
 
         return squaresCount;
+    }
+
+    protected override int Part1(string input)
+    {
+        var treePositions = ParseTreePositions(input);
+        return CountSquares(treePositions);
     }
 
     protected override int Part2(string input)
