@@ -45,3 +45,10 @@ script = ExtResource("3_bem8l")
 TestInput1 = Array[Object]([ExtResource("7_wuubd"), ExtResource("8_o0gg4"), ExtResource("9_f4gxp"), ExtResource("10_cnk1o")])
 TestInput2 = Array[Object]([ExtResource("12_srh03"), ExtResource("11_ygdvr"), ExtResource("13_ekmgx"), ExtResource("14_oc0qu")])
 PuzzleInput = ExtResource("11_o0gg4")
+
+[node name="Day3" parent="Days" unique_id=968833167 instance=ExtResource("1_iprnh")]
+layout_mode = 2
+script = ExtResource("3_bem8l")
+TestInput1 = Array[Object]([ExtResource("7_wuubd"), ExtResource("8_o0gg4"), ExtResource("9_f4gxp"), ExtResource("10_cnk1o")])
+TestInput2 = Array[Object]([ExtResource("12_srh03"), ExtResource("11_ygdvr"), ExtResource("13_ekmgx"), ExtResource("14_oc0qu")])
+PuzzleInput = ExtResource("11_o0gg4")
