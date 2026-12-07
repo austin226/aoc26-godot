@@ -41,9 +41,18 @@ public partial class Day03 : Day
         var width = lines.Length;
         for (var r = 0; r < width; r++)
         for (var c = 0; c < width; c++)
-            if (lines[r][c] != '#')
-                continue;
-        // TODO idk, somehow find the other 3 points :/
+        {
+            if (lines[r][c] != '#') continue;
+
+            for (var y = 0; y < width - r; y++)
+            for (var x = 1; x < width - c; x++)
+                if (!(x == 0 && y == 0) && Check(lines, r + y, c + x)
+                                        && Check(lines, r + y + x, c + x - y)
+                                        && Check(lines, r + x, c - y))
+                    // GD.Print($"Square at [({r},{c}),({r+y},{c+x}),({r+y+x},{c+x-y}),({r+x},{c-y})]. x={x},y={y}");
+                    total++;
+        }
+
         return total;
     }
 }
