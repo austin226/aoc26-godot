@@ -35,6 +35,15 @@
 [ext_resource type="Resource" uid="uid://wfwcavwjp74" path="res://TestInputs/D03_T16.tres" id="32_iv2ws"]
 [ext_resource type="Resource" uid="uid://dhicqqpigg3rr" path="res://TestInputs/D03_T17.tres" id="33_ac12k"]
 [ext_resource type="Resource" uid="uid://bhpu5x4bqe4vd" path="res://TestInputs/D03_T18.tres" id="34_3mooq"]
+[ext_resource type="Script" uid="uid://c5hcvsmpe81c2" path="res://Days/Day04.cs" id="36_m1y41"]
+[ext_resource type="Resource" uid="uid://yhnwc1pdi3tt" path="res://TestInputs/D04_T1.tres" id="37_dfrqy"]
+[ext_resource type="Resource" uid="uid://br8w3fg6sitp0" path="res://TestInputs/D04_T2.tres" id="38_aty24"]
+[ext_resource type="Resource" uid="uid://bi50kqxhyaofo" path="res://TestInputs/D04_T3.tres" id="39_0nidd"]
+[ext_resource type="Resource" uid="uid://e3w4f2sbdyoo" path="res://TestInputs/D04_T4.tres" id="40_22skf"]
+[ext_resource type="Resource" uid="uid://lb6dxhp5k5r8" path="res://TestInputs/D04_T5.tres" id="41_u3hfi"]
+[ext_resource type="Resource" uid="uid://dufwsxaynpefm" path="res://TestInputs/D04_T6.tres" id="42_gfmsc"]
+[ext_resource type="Resource" uid="uid://wtlnssq3s2le" path="res://TestInputs/D04_T7.tres" id="43_i8pyl"]
+[ext_resource type="Resource" uid="uid://nt6q14y3oeff" path="res://PuzzleInputs/D04.tres" id="44_gnlf0"]
 
 [node name="AOC26" type="Control" unique_id=1903763253]
 layout_mode = 3
@@ -72,3 +81,9 @@ script = ExtResource("16_srh03")
 TestInput1 = Array[Object]([ExtResource("17_grpv2"), ExtResource("18_6cm2x"), ExtResource("19_5bs46"), ExtResource("20_8ynif"), ExtResource("21_wf2h7"), ExtResource("22_baiwq"), ExtResource("23_3pxg8"), ExtResource("24_kk6la"), ExtResource("25_0dyql"), ExtResource("26_m1y41")])
 TestInput2 = Array[Object]([ExtResource("27_0dyql"), ExtResource("28_m1y41"), ExtResource("29_u1c77"), ExtResource("30_2vmf6"), ExtResource("31_k3w5o"), ExtResource("32_iv2ws"), ExtResource("33_ac12k"), ExtResource("34_3mooq")])
 PuzzleInput = ExtResource("27_u1c77")
+
+[node name="Day4" parent="Days" unique_id=894519129 instance=ExtResource("1_iprnh")]
+layout_mode = 2
+script = ExtResource("36_m1y41")
+TestInput1 = Array[Object]([ExtResource("37_dfrqy"), ExtResource("38_aty24"), ExtResource("39_0nidd"), ExtResource("40_22skf"), ExtResource("41_u3hfi"), ExtResource("42_gfmsc"), ExtResource("43_i8pyl")])
+PuzzleInput = ExtResource("44_gnlf0")
