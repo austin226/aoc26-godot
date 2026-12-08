@@ -12,6 +12,7 @@ public abstract partial class Day : HBoxContainer
 
     public override void _Ready()
     {
+        GetNode<Label>("%DayLabel").Text = $"Day {DayNumber}";
         TryPart1();
         TryPart2();
     }
