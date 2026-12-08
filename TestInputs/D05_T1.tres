@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="TestInput" format=3 uid="uid://buvnppdthb64l"]
+
+[ext_resource type="Script" uid="uid://dntl874damj76" path="res://TestInput.cs" id="1_6a5gd"]
+
+[resource]
+script = ExtResource("1_6a5gd")
+Input = "[9] [*9] [/2] [1->9] [oct] [bksp]"
+ExpectedOutput = 4268
+metadata/_custom_type_script = "uid://dntl874damj76"
