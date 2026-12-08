@@ -35,7 +35,7 @@ public partial class Day04 : Day
     private string ShortestInstructions(string barcode)
     {
         var threes = InstOfLen(5);
-        foreach (var three in threes) GD.Print(three);
+        // foreach (var three in threes) GD.Print(three);
         return "";
     }
 
@@ -48,7 +48,7 @@ public partial class Day04 : Day
         foreach (var line in lines)
         {
             var instr = ShortestInstructions(line);
-            GD.Print($"Instructions for barcode '{line}': '{instr}' ({instr.Length})");
+            // GD.Print($"Instructions for barcode '{line}': '{instr}' ({instr.Length})");
             total += instr.Length;
         }
 

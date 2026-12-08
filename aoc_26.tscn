@@ -45,6 +45,8 @@
 [ext_resource type="Resource" uid="uid://wtlnssq3s2le" path="res://TestInputs/D04_T7.tres" id="43_i8pyl"]
 [ext_resource type="Resource" uid="uid://nt6q14y3oeff" path="res://PuzzleInputs/D04.tres" id="44_gnlf0"]
 [ext_resource type="Script" uid="uid://cmj008m2sc5s" path="res://Days/Day05.cs" id="45_aty24"]
+[ext_resource type="Resource" uid="uid://buvnppdthb64l" path="res://TestInputs/D05_T1.tres" id="46_22skf"]
+[ext_resource type="Resource" uid="uid://jsjqxadq4ds8" path="res://PuzzleInputs/D05.tres" id="47_u3hfi"]
 
 [node name="AOC26" type="Control" unique_id=1903763253]
 layout_mode = 3
@@ -92,3 +94,5 @@ PuzzleInput = ExtResource("44_gnlf0")
 [node name="Day5" parent="Days" unique_id=1628050427 instance=ExtResource("1_iprnh")]
 layout_mode = 2
 script = ExtResource("45_aty24")
+TestInput1 = Array[Object]([ExtResource("46_22skf")])
+PuzzleInput = ExtResource("47_u3hfi")
